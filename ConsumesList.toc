@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Consumes List
+## Notes: Suivez vos objets manquants et les composants de leurs recettes.
+## Author: Copilot
+## Version: 1.0.0
+## Category: Inventory
+## SavedVariablesPerCharacter: ShoppingListDB
+## OptionalDeps: Auctionator, AuctionMaster
+
+ConsumesList.lua
